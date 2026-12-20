@@ -1,0 +1,3 @@
+displayName = Michal Jerzyk Mod
+author = Community Project
+version = 0.6.3

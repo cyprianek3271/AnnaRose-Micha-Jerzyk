@@ -1,0 +1,241 @@
+Mods: {
+	MichalJerzykMod: {
+		Items: {
+			PinkRibbon: {
+				DisplayName: "Anna's Pink Ribbon"
+				Tooltip: "A cosmetic keepsake from Anna Rose.\nFriendship smells like roses."
+			}
+			RoseCharm: {
+				DisplayName: "Rose Charm"
+				Tooltip: "+2 life regeneration\n+5% damage and +3% critical strike chance\nA gift from a true friend."
+			}
+			RoseBouquet: {
+				DisplayName: "Anna's Bouquet"
+				Tooltip: "Grants the Rosy Mood buff for 5 minutes."
+			}
+			RoseWand: {
+				DisplayName: "Rose Wand"
+				Tooltip: "Fires rose petals that slightly home in on enemies."
+			}
+			EngagementRing: {
+				DisplayName: "Engagement Ring"
+				Tooltip: "Keep it in your inventory and choose Heart while talking to Anna once you're together and her heart is full (10/10)."
+			}
+			WeddingBand: {
+				DisplayName: "Anna's Wedding Band"
+				Tooltip: "+4 defense, +3 life regeneration, +8% damage\nA symbol of your wedding."
+			}
+			RosyBathtub: {
+				DisplayName: "Anna's Rosy Bathtub"
+				Tooltip: "A tub of warm, rose-scented pink water. Anna is already waiting in it.\nRight-click while you are together to share a bath (once per day)."
+			}
+			HeartLocket: {
+				DisplayName: "Heart Locket"
+				Tooltip: "Summons a Heart Spirit that glows and follows you.\nA keepsake from the day Anna said yes."
+			}
+			ThornedInvitation: {
+				DisplayName: "Duel Invitation"
+				Tooltip: "Summons Lord Thorn, Anna's rejected suitor.\\nUse it when you're ready for a stern talk."
+			}
+			ThornShield: {
+				DisplayName: "Thorn Shield"
+				Tooltip: "+3 defense, 4% damage reduction\\nReflects part of the damage with thorns.\\nForged from a heart broken by jealousy."
+			}
+		}
+		Buffs: {
+			RosyMood: {
+				DisplayName: "Rosy Mood"
+				Description: "Increased life regeneration, movement speed and damage."
+			}
+			LoversBond: {
+				DisplayName: "Power of Love"
+				Description: "Being near Anna strengthens you. The power grows with your relationship."
+			}
+			RosyBath: {
+				DisplayName: "Rosy Bath"
+				Description: "Huge life regeneration, +40 life and mana, +8 defense, +12% damage, +8% crit chance, +1 minion slot and faster movement."
+			}
+			HeartSpiritBuff: {
+				DisplayName: "Heart Spirit"
+				Description: "A little pink heart glows and follows you."
+			}
+		}
+		Projectiles: {
+			RosePetal: {
+				DisplayName: "Rose Petal"
+			}
+			HeartSpirit: {
+				DisplayName: "Heart Spirit"
+			}
+			ThornPetal: {
+				DisplayName: "Thorn Petal"
+			}
+		}
+		Conditions: {
+			Level1: "Friendship level: Acquaintance"
+			Level2: "Friendship level: Friend"
+			Level3: "Friendship level: Close Friend"
+			Dating: "Relationship with Anna: Dating"
+		}
+		Bestiary: {
+			AnnaRose: "A cheerful wanderer who shows up after the Eye of Cthulhu is defeated. She loves roses, good company and quiet evenings in nature."
+			LordThorn: "A proud aristocrat who fell for Anna Rose, though she never returned his feelings. Instead of accepting the refusal he started sending letters, then appearing under her window, and now he comes for her himself. Rejection turned his rose into a thorn."
+		}
+		NPCs: {
+			AnnaRose: {
+				DisplayName: "Anna Rose"
+				TownNPCMood: {
+					Content: "I feel good here. Thank you for taking care of this place."
+					NoHome: "I'd love a place of my own. Even a small one, as long as it has flowers."
+					FarFromHome: "I'm too far from home. I miss my room."
+					LoveSpace: "I have so much room here. Wonderful!"
+					DislikeCrowded: "It's a bit crowded here, don't you think?"
+					HateCrowded: "Too many people! I need some air."
+				}
+				Buttons: {
+					Quest: "Friendship Quest"
+					Heart: "Heart"
+				}
+				Friendship: {
+					Level0: "Stranger"
+					Level1: "Acquaintance"
+					Level2: "Friend"
+					Level3: "Close Friend"
+					Level4: "Best Friend"
+					DailyBonus: "(Nice chat: friendship +1, total {0}/{1}.)"
+					LevelUp: "New friendship level with Anna: {0}!"
+					Reward1: "Anna hands you a Pink Ribbon."
+					Reward2: "Anna gives you five Bouquets."
+					Reward3: "Anna puts a Rose Charm around your neck."
+					Reward4: "Anna gives you her Rose Wand!"
+					Status: "Friendship: {0} ({1}/{2} pts to next level)"
+					StatusMax: "Friendship: {0} ({1} pts, max level)"
+				}
+				Romance: {
+					Stage0: "Friendship"
+					Stage1: "Dating"
+					Stage2: "Engaged"
+					Stage3: "Married"
+					Status: "Relationship: {0}\nHearts: [{1}] {2}/10"
+					NotReady: "It's too early to talk about that. Finish my requests first."
+					AlreadyToday: "We've already spent time together today. Come back tomorrow, okay?"
+					SpendTime1: "We sat in silence for a while, watching the flowers. It felt really nice. (Heart +1)"
+					SpendTime2: "I told you about my favorite garden and we laughed until evening. (Heart +1)"
+					SpendTime3: "I showed you how to weave a wreath. It came out a bit crooked, but it's ours. (Heart +1)"
+					Date1: "Anna took your hand and you went for a walk at sunset. (Heart +1, Rosy Mood buff)"
+					Date2: "A picnic under a tree, then lying back and stargazing. (Heart +1, Rosy Mood buff)"
+					Date3: "Anna tucked a flower in your hair and laughed about it for ages. (Heart +1, Rosy Mood buff)"
+					Married1: "Morning at your home. Anna handed you a cup of warm tea. It looks like a good day. (Rosy Mood buff, 10 minutes)"
+					Married2: "A quiet evening by the window. Anna rested her head on your shoulder and said nothing. She didn't need to. (Rosy Mood buff, 10 minutes)"
+					Married3: "Anna hums to herself while arranging flowers in a vase. A wonderful, ordinary day. (Rosy Mood buff, 10 minutes)"
+					ConfessHint: "The friendship hearts are full (5/5). To confess, keep Anna's Bouquet in your inventory (you can buy one in my shop) and choose Heart."
+					RingHint: "The heart is full (10/10). Keep an Engagement Ring in your inventory (anvil: 4 gold or platinum bars, Diamond, 2 Pink Gel) and choose Heart."
+					WeddingWait: "Anna blushes: Give me one day to prepare. Come back tomorrow with a Bouquet."
+					WeddingHint: "When it feels right, keep Anna's Bouquet in your inventory and choose Heart."
+					RingEarly: "A beautiful ring, but it isn't time yet. First we have to be together, and my heart has to be full."
+					GiftLove: "{0}! That's the most beautiful gift I've ever received! (Hearts +{1})"
+					GiftLike: "Oh, {0}! Thank you so much. (Hearts +{1})"
+					GiftDislike: "{0}... well. Thanks, I guess. (Hearts {1})"
+					GiftAlready: "I already got a gift from you today. Tomorrow again, okay?"
+					GiftFull: "A lovely gift, but my heart is full for now. Keep it for later."
+					Confess: "Anna takes the Bouquet, hides her face in the flowers and whispers: Yes... I'd like to be with you. You're a couple now! Near her, you'll feel the Power of Love. (You receive a Heart Locket.)"
+					Propose: "Anna covers her mouth with her hands. Yes! A thousand times yes! You're engaged. Prepare a Bouquet and come back tomorrow."
+					Wedding: "Under the stars Anna slipped a band onto your finger. You're married! (You receive Anna's Wedding Band.)"
+					WeddingAnnounce: "{0} and Anna Rose got married!"
+					Missed: "Anna whispers that she missed you. You haven't talked in a few days. (Heart -1)"
+					DailyGift: "Anna has a surprise for you: {0}x {1}."
+					Stargaze1: "Night, a blanket on the grass and a sky full of stars. Anna pointed at one and whispered a wish. (Heart +1, Rosy Mood buff)"
+					Stargaze2: "You lay side by side counting shooting stars until you ran out of numbers. (Heart +1, Rosy Mood buff)"
+					Stargaze3: "Anna rested her head on your shoulder and you watched the stars in silence. Nothing more was needed. (Heart +1, Rosy Mood buff)"
+					StargazeReward: "The sky was generous: {0}x Fallen Star dropped right into your hands."
+					Anniversary: "It's been {0} days since we got together! I have a little something for you: 2 Bouquets and a handful of gold."
+					InvitationGift: "Anna presses a black envelope into your hand: This is an invitation from Lord Thorn. I can't deal with him any longer. End it once and for all... just don't hurt him. Okay, maybe a little. (You receive a Duel Invitation.)"
+					SuitorThanks: "Anna throws her arms around you: Thank you! I'm not afraid of him anymore. I owe you so much. (Hearts +2, gold reward)"
+					Next0: "Before the confession, hearts only grow up to 5/10. Spend time with me once a day (Heart) and give gifts: hold them in your hand or on the cursor."
+					Next1: "Hearts grow up to 10/10: one date a day (Heart) and gifts."
+					ConfirmConfess: "Anna glances at the Bouquet and her heart beats faster. Do you want to confess your feelings? Click Heart once more to confirm. (Uses one Bouquet.)"
+					ConfirmPropose: "Are you sure you want to propose to Anna? Click Heart once more to confirm. (Uses the Engagement Ring.)"
+					ConfirmWedding: "Are you sure you want to marry Anna? Click Heart once more to confirm. (Uses one Bouquet.)"
+				}
+				Quests: {
+					Ask1: "Could you bring me {0}x {1}? I want to make a wreath for my table."
+					Ask2: "I need {0}x {1}. Odd, I know, but I like things that are pink and sticky."
+					Ask3: "I could use {0}x {1}. I'm planning to sew myself a new dress."
+					Ask4: "I'm looking for {0}x {1}. I'd like to cook something that glows in the dark."
+					Ask5: "This one is hard: bring me {0}x {1}. I want to be sure you're as strong as your heart."
+					Done1: "They smell wonderful! Thank you."
+					Done2: "Oh, so fresh! You've made me very happy."
+					Done3: "Perfect! I'll make something beautiful out of this."
+					Done4: "Wonderful, they glow like little stars."
+					Done5: "I can't believe you did it! You're truly special."
+					NeedMore: "Not yet... I need {0}x {1}, and you have {2}."
+					Reward: "Quest complete! Friendship +{0}."
+					AllDone: "Those were all my requests. Thank you for being by my side. And now... maybe we could get to know each other even better? Choose the Heart button."
+				}
+				Dialogue: {
+					First: "Oh, hello! I'm Anna Rose. I arrived recently and... I think I've settled in. Talk to me every day and we'll become friends!"
+					Day1: "Beautiful day, isn't it? It makes me want to smell the flowers."
+					Day2: "The sun is out and I feel like taking a walk. Care to join me?"
+					Day3: "I heard the monsters are calmer today. Still, better safe than sorry."
+					Day4: "Roses grow best when someone takes care of them. Just like friendship."
+					Night1: "The night is beautiful, but I'm a bit scared. Stay a while."
+					Night2: "The moon is especially bright tonight. Look!"
+					Night3: "Can't sleep? Me neither. Too many thoughts."
+					Rain1: "I love the rain. The smell of wet earth and flowers, nothing better."
+					Rain2: "When it rains I'm in no hurry at all. Let's stay here together."
+					BloodMoon1: "The moon is red... Please, be careful!"
+					Hallow1: "This place sparkles like a fairy tale. It feels like a pink dream."
+					Snow1: "Brr, it's cold! Good thing I have my ribbon, it warms me up a little."
+					Evil1: "This land is wicked... I'd rather stay on the side of the flowers."
+					Skeletron1: "I heard you defeated the old dungeon guardian. I'm impressed!"
+					HardMode1: "The world has changed, hasn't it? I can feel it in the air."
+					Dating1: "I'm glad you're by my side. Did you know I get braver around you?"
+					Dating2: "This morning I caught myself smiling at the flowers. That's because of you."
+					Dating3: "Don't tell anyone, but I wait for your visits all day."
+					Engaged1: "Fiancee... I still can't believe how that sounds."
+					Engaged2: "I've been planning the wedding in my head since morning. There will be roses. Lots of roses."
+					Married1: "Good morning, dear. I made you a little surprise, take a look around."
+					Married2: "Wherever you go, come back to me. I'll always be waiting."
+					Married3: "The house has smelled of roses ever since you came into my life."
+					Level1_1: "Nice to see you again. We're starting to understand each other."
+					Level1_2: "Did you know I can recognize your footsteps? Every time they're different."
+					Level2_1: "I'm always happy when you drop by. Don't stop."
+					Level2_2: "Without you it would be a lot more boring around here."
+					Level3_1: "Let me tell you a secret: you're my favorite person to talk to."
+					Level3_2: "For friends I have discounts and plenty of patience."
+					Level4_1: "You're like family to me. Thank you for everything."
+					Level4_2: "Wherever you go, remember: there's always a place for you here."
+					Suitor1: "I got another letter from Lord Thorn. It smells of black roses and desperation. I don't want to see him!"
+					Suitor2: "Lord Thorn has been standing under my window for three nights. I told him no, but I don't think he understands the word."
+					SuitorDefeated1: "It's quieter in town now. I'm glad he didn't come back."
+					SuitorDefeated2: "Sometimes I still look for a black rose in my window. But it's gone. Thank you."
+				}
+			}
+			LordThorn: {
+				DisplayName: "Lord Thorn"
+			}
+		}
+		Tiles: {
+			RosyBathtubTile: {
+				MapEntry: "Anna's Rosy Bathtub"
+			}
+		}
+		Bath: {
+			TooEarly: "Anna splashes water at you and giggles: We're not close enough to bathe together yet... Let's be a couple first."
+			Already: "Anna smiles sleepily over the foam: We already soaked today. Come back tomorrow, okay?"
+			Enjoy1: "Warm, rose-scented water and lots of foam. Anna rests her head on the rim and sighs happily. You receive Rosy Bath!"
+			Enjoy2: "Bubbles, steam and quiet conversation. All your worries dissolve in the pink water. You receive Rosy Bath!"
+			Enjoy3: "Anna tries to give you a foam mustache and you both laugh until the water ripples. You receive Rosy Bath!"
+			Married1: "An evening in the tub together, like every day, yet it still feels like the first time. You receive Rosy Bath!"
+			Married2: "Anna hums softly and the whole tired world stays outside the door. You receive Rosy Bath!"
+		}
+		Boss: {
+			LordThorn: {
+				Spawn: "Lord Thorn: Anna is mine! Nobody will take her from me!"
+				Phase2: "Lord Thorn: Why did she choose you?! Jealousy burns me from the inside!"
+				Death: "Lord Thorn: Anna... why don't you love me? ...I understand. Farewell. I promise I won't return."
+				Win: "Lord Thorn: Ha! Now nothing stands between me and Anna."
+			}
+		}
+	}
+}

@@ -1,0 +1,241 @@
+Mods: {
+	MichalJerzykMod: {
+		Items: {
+			PinkRibbon: {
+				DisplayName: "Różowa Wstążka Anny"
+				Tooltip: "Kosmetyczna pamiątka od Anny Rose.\nPrzyjaźń pachnie różami."
+			}
+			RoseCharm: {
+				DisplayName: "Różany Amulet"
+				Tooltip: "+2 regeneracji życia\n+5% obrażeń i +3% szansy na trafienie krytyczne\nPodarunek od prawdziwej przyjaciółki."
+			}
+			RoseBouquet: {
+				DisplayName: "Bukiet Anny"
+				Tooltip: "Daje buff Różanego Nastroju na 5 minut."
+			}
+			RoseWand: {
+				DisplayName: "Różdżka Róż"
+				Tooltip: "Wystrzeliwuje płatki róż, które lekko naprowadzają się na wrogów."
+			}
+			EngagementRing: {
+				DisplayName: "Pierścionek Zaręczynowy"
+				Tooltip: "Miej go w ekwipunku i wybierz Serce przy Annie, gdy jesteście w związku, a jej serce jest pełne (10/10)."
+			}
+			WeddingBand: {
+				DisplayName: "Obrączka Anny"
+				Tooltip: "+4 obrony, +3 regeneracji życia, +8% obrażeń\nSymbol waszego ślubu."
+			}
+			RosyBathtub: {
+				DisplayName: "Różowa Wanna Anny"
+				Tooltip: "Wanna z pachnącą różami, różową wodą. Anna już w niej czeka.\nKliknij prawym przyciskiem, gdy jesteście parą, żeby wziąć wspólną kąpiel (raz dziennie)."
+			}
+			HeartLocket: {
+				DisplayName: "Medalion Serca"
+				Tooltip: "Przyzywa Duszka Serca, który świeci i podąża za tobą.\nPamiątka z dnia, w którym Anna powiedziała tak."
+			}
+			ThornedInvitation: {
+				DisplayName: "Zaproszenie na Pojedynek"
+				Tooltip: "Przywołuje Lorda Cierń, odrzuconego zalotnika Anny.\\nUżyj, gdy będziesz gotowy na rozmowę na argumenty."
+			}
+			ThornShield: {
+				DisplayName: "Tarcza Cierni"
+				Tooltip: "+3 obrony, 4% mniejsze obrażenia\\nOdbija część obrażeń kolcami.\\nWykuta ze złamanego serca zazdrości."
+			}
+		}
+		Buffs: {
+			RosyMood: {
+				DisplayName: "Różany Nastrój"
+				Description: "Zwiększona regeneracja, prędkość ruchu i obrażenia."
+			}
+			LoversBond: {
+				DisplayName: "Siła Miłości"
+				Description: "Bliskość Anny wzmacnia cię. Moc rośnie wraz z waszym związkiem."
+			}
+			RosyBath: {
+				DisplayName: "Różana Kąpiel"
+				Description: "Ogromna regeneracja, +40 życia i many, +8 obrony, +12% obrażeń, +8% szansy krytycznej, +1 stróż i szybszy ruch."
+			}
+			HeartSpiritBuff: {
+				DisplayName: "Duszek Serca"
+				Description: "Różowe serduszko świeci i podąża za tobą."
+			}
+		}
+		Projectiles: {
+			RosePetal: {
+				DisplayName: "Płatek Róży"
+			}
+			HeartSpirit: {
+				DisplayName: "Duszek Serca"
+			}
+			ThornPetal: {
+				DisplayName: "Cierniowy Płatek"
+			}
+		}
+		Conditions: {
+			Level1: "Poziom przyjaźni: Znajoma"
+			Level2: "Poziom przyjaźni: Koleżanka"
+			Level3: "Poziom przyjaźni: Przyjaciółka"
+			Dating: "Relacja z Anną: Związek"
+		}
+		Bestiary: {
+			AnnaRose: "Pogodna wędrowniczka, która pojawia się po pokonaniu Oka Cthulhu. Uwielbia róże, dobre towarzystwo i spokojne wieczory na łonie natury."
+			LordThorn: "Dumny arystokrata, który zakochał się w Annie Rose, choć ona nigdy nie odwzajemniła jego uczuć. Zamiast pogodzić się z odmową, zaczął pisać listy, potem pojawiać się pod jej oknem, a teraz przychodzi po nią sam. Odrzucenie zamieniło jego różę w cierń."
+		}
+		NPCs: {
+			AnnaRose: {
+				DisplayName: "Anna Rose"
+				TownNPCMood: {
+					Content: "Dobrze mi tu. Dziękuję, że dbasz o to miejsce."
+					NoHome: "Chciałabym mieć własny kąt... Nawet mały, byle z kwiatami."
+					FarFromHome: "Za daleko od domu. Tęsknię za moim pokojem."
+					LoveSpace: "Mam tu mnóstwo miejsca. Cudownie!"
+					DislikeCrowded: "Trochę tu tłoczno, nie sądzisz?"
+					HateCrowded: "Za dużo ludzi! Potrzebuję oddechu."
+				}
+				Buttons: {
+					Quest: "Zadanie przyjaźni"
+					Heart: "Serce"
+				}
+				Friendship: {
+					Level0: "Nieznajoma"
+					Level1: "Znajoma"
+					Level2: "Koleżanka"
+					Level3: "Przyjaciółka"
+					Level4: "Najlepsza przyjaciółka"
+					DailyBonus: "(Miła pogawędka: przyjaźń +1, razem {0}/{1}.)"
+					LevelUp: "Nowy poziom przyjaźni z Anną: {0}!"
+					Reward1: "Anna wręcza ci Różową Wstążkę."
+					Reward2: "Anna daje ci pięć Bukietów."
+					Reward3: "Anna zakłada ci na szyję Różany Amulet."
+					Reward4: "Anna oddaje ci swoją Różdżkę Róż!"
+					Status: "Przyjaźń: {0} ({1}/{2} pkt do następnego poziomu)"
+					StatusMax: "Przyjaźń: {0} ({1} pkt, poziom maksymalny)"
+				}
+				Romance: {
+					Stage0: "Przyjaźń"
+					Stage1: "Związek"
+					Stage2: "Zaręczeni"
+					Stage3: "Małżeństwo"
+					Status: "Relacja: {0}\nSerca: [{1}] {2}/10"
+					NotReady: "Jeszcze za wcześnie, żeby o tym rozmawiać. Wykonaj najpierw moje prośby."
+					AlreadyToday: "Dziś już spędziliśmy razem czas. Wróć jutro, dobrze?"
+					SpendTime1: "Posiedzieliśmy chwilę w ciszy, patrząc na kwiaty. Było mi bardzo dobrze. (Serce +1)"
+					SpendTime2: "Opowiedziałam ci o moim ulubionym ogrodzie i śmialiśmy się do wieczora. (Serce +1)"
+					SpendTime3: "Pokazałam ci, jak się plecie wianek. Wyszedł trochę krzywy, ale jest nasz. (Serce +1)"
+					Date1: "Anna wzięła cię za rękę i poszliście na spacer o zachodzie słońca. (Serce +1, buff Różany Nastrój)"
+					Date2: "Piknik pod drzewem, a potem długie leżenie i wypatrywanie gwiazd. (Serce +1, buff Różany Nastrój)"
+					Date3: "Anna wplotła ci kwiat we włosy i długo się z tego śmiała. (Serce +1, buff Różany Nastrój)"
+					Married1: "Poranek w waszym domu. Anna podała ci kubek ciepłej herbaty. Dzień zapowiada się dobrze. (Buff Różany Nastrój, 10 minut)"
+					Married2: "Wspólny wieczór przy oknie. Anna oparła głowę na twoim ramieniu i nic nie mówiła. Nie trzeba było. (Buff Różany Nastrój, 10 minut)"
+					Married3: "Anna nuci coś pod nosem, układając kwiaty w wazonie. Cudowny, zwyczajny dzień. (Buff Różany Nastrój, 10 minut)"
+					ConfessHint: "Serca przyjaźni są pełne (5/5). Aby wyznać uczucia, miej w ekwipunku Bukiet Anny (kupisz go u mnie w sklepie) i wybierz Serce."
+					RingHint: "Serce jest pełne (10/10). Miej w ekwipunku Pierścionek Zaręczynowy (kowadło: 4 sztabki złota lub platyny, Diament, 2 Pink Gel) i wybierz Serce."
+					WeddingWait: "Anna rumieni się: Daj mi jeden dzień na przygotowania. Wróć jutro z Bukietem."
+					WeddingHint: "Gdy poczujesz, że to ten moment, miej w ekwipunku Bukiet Anny i wybierz Serce."
+					RingEarly: "Piękny pierścionek, ale to jeszcze nie czas. Najpierw musimy być razem, a moje serce musi być pełne."
+					GiftLove: "{0}! To najpiękniejszy prezent, jaki dostałam! (Serca +{1})"
+					GiftLike: "O, {0}! Bardzo dziękuję. (Serca +{1})"
+					GiftDislike: "{0}... no cóż. Dziękuję, chyba. (Serca {1})"
+					GiftAlready: "Dziś już dostałam od ciebie prezent. Jutro znowu, dobrze?"
+					GiftFull: "Piękny prezent, ale moje serce jest na razie pełne. Zachowaj go na później."
+					Confess: "Anna bierze od ciebie Bukiet, ukrywa twarz w kwiatach i szepcze: Tak... chciałabym z tobą być. Od teraz jesteście parą! Gdy będziesz blisko niej, poczujesz Siłę Miłości. (Otrzymujesz Medalion Serca.)"
+					Propose: "Anna zakrywa usta dłońmi. Tak! Tysiąc razy tak! Jesteście zaręczeni. Przygotuj Bukiet i wróć jutro."
+					Wedding: "Pod gwiazdami Anna wsunęła ci na palec Obrączkę. Jesteście małżeństwem! (Otrzymujesz Obrączkę Anny.)"
+					WeddingAnnounce: "{0} i Anna Rose wzięli ślub!"
+					Missed: "Anna szepcze, że tęskniła. Nie rozmawialiście od kilku dni. (Serce -1)"
+					DailyGift: "Anna ma dla ciebie niespodziankę: {0}× {1}."
+					Stargaze1: "Noc, koc rozłożony na trawie i niebo pełne gwiazd. Anna wskazała jedną z nich i szepnęła życzenie. (Serce +1, buff Różany Nastrój)"
+					Stargaze2: "Leżeliście obok siebie i liczyliście spadające gwiazdy, aż zabrakło wam liczb. (Serce +1, buff Różany Nastrój)"
+					Stargaze3: "Anna oparła głowę na twoim ramieniu i patrzyliście na gwiazdy w milczeniu. Nie trzeba było nic więcej. (Serce +1, buff Różany Nastrój)"
+					StargazeReward: "Niebo było hojne: spadło {0}× Spadająca Gwiazda i wpadło wprost do twoich rąk."
+					Anniversary: "Dziś mija {0} dni, odkąd jesteśmy razem! Mam dla ciebie drobiazg: 2 Bukiety i garść złota."
+					InvitationGift: "Anna wciska ci do ręki czarną kopertę: To zaproszenie od Lorda Cierń. Nie mam siły się z nim dłużej męczyć. Skończ to raz na zawsze... tylko nie zrób mu krzywdy. No dobrze, odrobinę możesz. (Otrzymujesz Zaproszenie na Pojedynek.)"
+					SuitorThanks: "Anna rzuca ci się na szyję: Dziękuję! Już się go nie boję. Masz u mnie ogromny dług. (Serca +2, nagroda w złocie)"
+					Next0: "Do wyznania serca rosną maksymalnie do 5/10. Spędzaj ze mną czas raz dziennie (Serce) i dawaj prezenty: trzymaj je w ręku albo na kursorze."
+					Next1: "Serca rosną do 10/10: randki raz dziennie (Serce) i prezenty."
+					ConfirmConfess: "Anna zerka na Bukiet i jej serce bije szybciej. Czy chcesz wyznać jej uczucia? Kliknij Serce jeszcze raz, aby potwierdzić. (Zużyjesz jeden Bukiet.)"
+					ConfirmPropose: "Czy na pewno chcesz oświadczyć się Annie? Kliknij Serce jeszcze raz, aby potwierdzić. (Zużyjesz Pierścionek Zaręczynowy.)"
+					ConfirmWedding: "Czy na pewno chcesz wziąć ślub z Anną? Kliknij Serce jeszcze raz, aby potwierdzić. (Zużyjesz jeden Bukiet.)"
+				}
+				Quests: {
+					Ask1: "Czy możesz mi przynieść {0}× {1}? Chcę ułożyć wianek na stół."
+					Ask2: "Potrzebuję {0}× {1}. Dziwne, wiem, ale lubię, kiedy coś jest różowe i lepkie."
+					Ask3: "Przydałoby mi się {0}× {1}. Planuję uszyć sobie nową sukienkę."
+					Ask4: "Szukam {0}× {1}. Chciałabym ugotować coś, co świeci w ciemności."
+					Ask5: "To trudne zadanie: przynieś mi {0}× {1}. Chcę mieć pewność, że twoja siła dorównuje twojemu sercu."
+					Done1: "Pachną cudownie! Dziękuję ci."
+					Done2: "Ach, jakie świeże! Bardzo mnie to ucieszyło."
+					Done3: "Idealne! Z tego uszyję coś pięknego."
+					Done4: "Wspaniałe, świecą jak małe gwiazdki."
+					Done5: "Nie wierzę, że się udało! To naprawdę wyjątkowe."
+					NeedMore: "Jeszcze nie to... Potrzebuję {0}× {1}, a ty masz {2}."
+					Reward: "Zadanie wykonane! Przyjaźń +{0}."
+					AllDone: "To były wszystkie moje prośby. Dziękuję, że jesteś przy mnie. A teraz... może poznajmy się jeszcze lepiej? Wybierz przycisk Serce."
+				}
+				Dialogue: {
+					First: "O, cześć! Jestem Anna Rose. Pojawiłam się tu niedawno i... chyba się zadomowiłam. Porozmawiaj ze mną codziennie, a zostaniemy przyjaciółmi!"
+					Day1: "Piękny dzień, prawda? Aż chce się wąchać kwiaty."
+					Day2: "Słońce świeci, a ja mam ochotę na spacer. Dołączysz?"
+					Day3: "Słyszałam, że potwory dziś są spokojniejsze. Ale ostrożność nie zawadzi."
+					Day4: "Róże rosną najlepiej, gdy ktoś o nie dba. Tak jak przyjaźń."
+					Night1: "Noc jest piękna, ale trochę się boję. Zostań chwilę."
+					Night2: "Księżyc jest dziś wyjątkowo jasny. Patrz!"
+					Night3: "Nie śpisz? Ja też nie. Za dużo myśli."
+					Rain1: "Uwielbiam deszcz. Zapach mokrej ziemi i kwiatów, nic lepszego."
+					Rain2: "Gdy pada, nigdzie się nie spieszę. Zostańmy tu razem."
+					BloodMoon1: "Księżyc jest czerwony... Proszę, uważaj na siebie!"
+					Hallow1: "Ta okolica błyszczy jak z bajki. Czuję się tu jak w różowym śnie."
+					Snow1: "Brr, zimno! Dobrze, że mam swoją wstążkę, trochę ogrzewa."
+					Evil1: "Ta ziemia jest zła... Wolę zostać po stronie kwiatów."
+					Skeletron1: "Podobno stary strażnik lochu został pokonany! Jestem pod wrażeniem."
+					HardMode1: "Świat się zmienił, prawda? Czuję to w powietrzu."
+					Dating1: "Cieszę się, że jesteś przy mnie. Wiesz, że robię się wtedy odważniejsza?"
+					Dating2: "Dziś rano złapałam się na tym, że uśmiecham się do kwiatów. To przez ciebie."
+					Dating3: "Nie mów nikomu, ale czekam na twoje wizyty cały dzień."
+					Engaged1: "Narzeczona... Jeszcze nie mogę uwierzyć, że tak to brzmi."
+					Engaged2: "Planuję ślub w głowie od rana. Będą róże. Dużo róż."
+					Married1: "Dzień dobry, kochanie. Zrobiłam ci niespodziankę, rozejrzyj się."
+					Married2: "Gdziekolwiek idziesz, wracaj do mnie. Zawsze będę czekać."
+					Married3: "Dom pachnie różami, odkąd jesteś w moim życiu."
+					Level1_1: "Miło cię znowu widzieć. Zaczynamy się rozumieć."
+					Level1_2: "Wiesz, że potrafię zapamiętać twój krok? Za każdym razem inny."
+					Level2_1: "Zawsze się cieszę, gdy wpadasz. Nie przestawaj."
+					Level2_2: "Gdyby nie ty, tu byłoby znacznie nudniej."
+					Level3_1: "Powiem ci w sekrecie: z nikim nie rozmawia mi się tak dobrze jak z tobą."
+					Level3_2: "Dla przyjaciół mam zniżki i dużo cierpliwości."
+					Level4_1: "Jesteś dla mnie jak rodzina. Dziękuję za wszystko."
+					Level4_2: "Gdziekolwiek pójdziesz, pamiętaj: zawsze mam tu miejsce dla ciebie."
+					Suitor1: "Znowu dostałam list od Lorda Cierń. Pachnie czarnymi różami i desperacją. Nie chcę go widzieć!"
+					Suitor2: "Lord Cierń stoi pod moim oknem od trzech nocy. Powiedziałam mu nie, ale chyba nie rozumie tego słowa."
+					SuitorDefeated1: "Po wszystkim w mieście jest jakoś ciszej. Dobrze, że już nie wrócił."
+					SuitorDefeated2: "Czasem wciąż rozglądam się za czarną różą w oknie. Ale już jej nie ma. Dziękuję."
+				}
+			}
+			LordThorn: {
+				DisplayName: "Lord Cierń"
+			}
+		}
+		Tiles: {
+			RosyBathtubTile: {
+				MapEntry: "Różowa Wanna Anny"
+			}
+		}
+		Bath: {
+			TooEarly: "Anna chlapie wodą w twoją stronę i chichocze: Jeszcze nie jesteśmy tak blisko, żeby kąpać się razem... Najpierw bądźmy parą."
+			Already: "Anna uśmiecha się sennie znad piany: Dziś już się wymoczyliśmy. Wróć jutro, dobrze?"
+			Enjoy1: "Ciepła, pachnąca różami woda i dużo piany. Anna opiera głowę o brzeg wanny i wzdycha z zadowoleniem. Otrzymujesz Różaną Kąpiel!"
+			Enjoy2: "Bąbelki, para i spokojna rozmowa. Wszystkie troski rozpuszczają się w różowej wodzie. Otrzymujesz Różaną Kąpiel!"
+			Enjoy3: "Anna próbuje zrobić ci z piany wąsy i śmiejecie się, aż woda faluje. Otrzymujesz Różaną Kąpiel!"
+			Married1: "Wspólny wieczór w wannie, jak co dzień, a mimo to wciąż jak za pierwszym razem. Otrzymujesz Różaną Kąpiel!"
+			Married2: "Anna nuci coś cicho, a ty czujesz, jak cały zmęczony świat zostaje za drzwiami. Otrzymujesz Różaną Kąpiel!"
+		}
+		Boss: {
+			LordThorn: {
+				Spawn: "Lord Cierń: Anna jest moja! Nikt mi jej nie odbierze!"
+				Phase2: "Lord Cierń: Dlaczego ona wybrała ciebie?! Zazdrość pali mnie od środka!"
+				Death: "Lord Cierń: Anna... dlaczego mnie nie kochasz? ...Rozumiem. Żegnaj. Obiecuję, że już nie wrócę."
+				Win: "Lord Cierń: Ha! Teraz nic nie stoi mi na drodze do Anny."
+			}
+		}
+	}
+}
